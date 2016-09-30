@@ -3,7 +3,7 @@
 * [Modelagem](https://github.com/strAuto/Projeto/wiki/Modelagem)
 * [Modelo de mundo](https://github.com/strAuto/Projeto/wiki/Modelo-do-mundo)
  * [Sistema de navegação](https://github.com/strAuto/Projeto/wiki/Sistema-de-navega%C3%A7%C3%A3o)
- * Sistema de sensoriamento
+ * [Sistema de sensoriamento](https://github.com/strAuto/Projeto/wiki/Sistema-de-sensoriamento)
  * Sistema de decisão
 * Ferramentas
 * Progresso
