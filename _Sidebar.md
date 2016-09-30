@@ -7,6 +7,6 @@
  * [Sistema de decisão](https://github.com/strAuto/Projeto/wiki/Sistema-de-decis%C3%A3o)
 * [Ferramentas](https://github.com/strAuto/Projeto/wiki/Ferramentas)
 * [Progresso](https://github.com/strAuto/Projeto/wiki/Progresso)
-* Planejamento
+* [Planejamento](https://github.com/strAuto/Projeto/wiki/Planejamento)
 * Conclusão
 * Referências
