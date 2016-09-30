@@ -1,0 +1,3 @@
+Conforme dito acima, a matriz será gerada no GIMP e importada para a aplicação. A matriz já foi gerada e carregada no programa. Trata-se de uma matriz de inteiros em que cada número representa uma significação no mapa da Figura 2. 
+
+Agora o projeto está na fase da geração do caminho a ser percorrido pelo veículo por meio do grafo direcionado e valorado. Para a geração do caminho serão dados dois pontos, Origem e Destino, por meio deles será calculado o grafo, que pode ser recalculado no meio do programa caso seja necessário uma alteração de rota. A alteração de rota ocorrerá, por exemplo, se o ponto ‘Destino’ for modificado.
