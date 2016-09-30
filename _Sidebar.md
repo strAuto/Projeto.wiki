@@ -6,7 +6,7 @@
  * [Sistema de sensoriamento](https://github.com/strAuto/Projeto/wiki/Sistema-de-sensoriamento)
  * [Sistema de decisão](https://github.com/strAuto/Projeto/wiki/Sistema-de-decis%C3%A3o)
 * [Ferramentas](https://github.com/strAuto/Projeto/wiki/Ferramentas)
-* Progresso
+* [Progresso](https://github.com/strAuto/Projeto/wiki/Progresso)
 * Planejamento
 * Conclusão
 * Referências
