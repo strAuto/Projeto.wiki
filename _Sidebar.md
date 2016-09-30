@@ -9,4 +9,4 @@
 * [Progresso](https://github.com/strAuto/Projeto/wiki/Progresso)
 * [Planejamento](https://github.com/strAuto/Projeto/wiki/Planejamento)
 * [Conclusão](https://github.com/strAuto/Projeto/wiki/Conclus%C3%A3o)
-* Referências
+* [Referências](https://github.com/strAuto/Projeto/wiki/Refer%C3%AAncias)
